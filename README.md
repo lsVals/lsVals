@@ -1,4 +1,4 @@
-## Hi there 👋 HOLA, BIENVENIDOS!
+##  HOLA, BIENVENIDOS!
 
 Tecnologias que domino: html,ccs,python,javascript, java, aunque no las domino tengo conocimientos.
 
